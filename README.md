@@ -10,7 +10,7 @@
 |---|---|
 | `JellyEpubReader_v2.3_win64_portable.exe` | **单文件版**，双击即用，方便转发（约 36 MB） |
 | `JellyEpubReader_v2.3_win64_folder.zip` | **文件夹版**，解压后运行 `果冻喵阅读器_v2.3.exe`，启动更快、杀毒误报更少（约 36 MB 压缩包，解压后 82 MB） |
-| `果冻喵阅读器_v2.3_介绍文档.docx` | 图文介绍文档（含功能截图与更新一览） |
+| `JellyEpubReader_v2.3_Guide.docx` | 图文介绍文档（含功能截图与更新一览） |
 | `SHA256SUMS.txt` | 各发布文件的 SHA256 / MD5 校验值 |
 
 旧版 `v2.2` 也保留在 Releases 中，可按需要下载。
@@ -59,4 +59,4 @@ certutil -hashfile JellyEpubReader_v2.3_win64_portable.exe SHA256
 
 ## 反馈
 
-使用中遇到问题或有建议，欢迎在 [Issues](../../issues) 留言，也可以扫码加好友探讨（二维码见 `果冻喵阅读器_v2.3_介绍文档.docx` 末尾）。
+使用中遇到问题或有建议，欢迎在 [Issues](../../issues) 留言，也可以扫码加好友探讨（二维码见 `JellyEpubReader_v2.3_Guide.docx` 末尾）。
